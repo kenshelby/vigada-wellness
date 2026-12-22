@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VigadaCare Wellness | Authentic Ayurveda & Panchakarma in Indirapuram</title>
+    <script src="https://tailwindcss.com"></script>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            50: '#f3f7f4',
+                            100: '#e2ece4',
+                            600: '#2d5a43',
+                            800: '#1b3b2b',
+                            900: '#12291e',
+                        },
+                        sand: {
+                            50: '#fbf9f5',
+                            100: '#f4efe6',
+                            200: '#e8decb',
+                        },
+                        gold: {
+                            500: '#c59b47',
+                            600: '#a88032',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-sand-50 text-stone-800 font-sans antialiased selection:bg-forest-800 selection:text-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-forest-900 text-sand-100 text-xs py-2.5 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <p class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>Open Mon & Wed–Sun: 9:00 AM – 7:00 PM (Closed Tuesdays)</span>
+            </p>
+            <div class="flex items-center gap-4">
+                <a href="tel:+918595940275" class="hover:text-gold-500 transition">📞 +91 85959 40275</a>
+                <span class="hidden sm:inline text-forest-600">|</span>
+                <span class="hidden sm:inline">Niti Khand I, Indirapuram, Ghaziabad</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Glassmorphic Navbar -->
+    <header class="sticky top-0 z-40 bg-sand-50/85 backdrop-blur-md border-b border-sand-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <div
+                    class="w-10 h-10 rounded-full bg-forest-800 text-sand-50 flex items-center justify-center font-serif text-2xl font-bold">
+                    V
+                </div>
+                <div>
+                    <span
+                        class="font-serif text-2xl font-bold tracking-tight text-forest-900 block leading-none">VigadaCare</span>
+                    <span class="text-[11px] uppercase tracking-[0.2em] text-gold-600 font-semibold">Ayurveda &
+                        Panchakarma</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-700">
+                <a href="#therapies" class="hover:text-forest-800 transition">Therapies</a>
+                <a href="#specialties" class="hover:text-forest-800 transition">Clinical Care</a>
+                <a href="#packages" class="hover:text-forest-800 transition">Wellness Programs</a>
+                <a href="#visit" class="hover:text-forest-800 transition">Visit Clinic</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <button onclick="openModal('Free Doctor Consultation')"
+                    class="bg-forest-800 hover:bg-forest-900 text-white text-sm font-medium px-5 py-2.5 rounded-full transition shadow-sm hover:shadow">
+                    Book Consultation
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-800 text-xs font-semibold tracking-wide">
+                        <span>★ 4.9 Rated in Indirapuram</span>
+                        <span>•</span>
+                        <span>Root-Cause Ayurvedic Healing</span>
+                    </div>
+
+                    <h1
+                        class="font-serif text-5xl sm:text-6xl lg:text-7xl font-semibold text-forest-900 leading-[1.08]">
+                        A healthy outside starts from <span class="italic text-gold-600 font-normal">within.</span>
+                    </h1>
+
+                    <p class="text-lg text-stone-600 max-w-2xl leading-relaxed">
+                        Experience personalized Nadi Pariksha consultations, classical Panchakarma detox, and
+                        restorative herbal therapies in a calm, sanitized sanctuary in Indirapuram.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <button onclick="openModal('Free Ayurvedic Consultation')"
+                            class="bg-forest-800 hover:bg-forest-900 text-white font-medium px-7 py-3.5 rounded-full transition shadow-md">
+                            Book Free Doctor Consultation
+                        </button>
+                        <a href="#therapies"
+                            class="px-7 py-3.5 rounded-full border border-stone-300 hover:border-forest-800 text-forest-900 font-medium transition bg-white/60">
+                            Explore Therapies
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-sand-200 max-w-lg">
+                        <div>
+                            <p class="font-serif text-3xl font-bold text-forest-900">100%</p>
+                            <p class="text-xs text-stone-500 mt-0.5">Classical Formulations</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-3xl font-bold text-forest-900">4.9 ★</p>
+                            <p class="text-xs text-stone-500 mt-0.5">Patient Satisfaction</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-3xl font-bold text-forest-900">Sanitized</p>
+                            <p class="text-xs text-stone-500 mt-0.5">Private Therapy Suites</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl bg-forest-100 relative">
+                        <img src="https://unsplash.com" alt="Ayurvedic oil massage and Shirodhara wellness therapy"
+                            class="w-full h-full object-cover" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-forest-900/70 via-transparent to-transparent">
+                        </div>
+                        <div
+                            class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-5 rounded-2xl shadow-lg">
+                            <p class="text-xs uppercase tracking-wider text-gold-600 font-semibold">Signature Ritual</p>
+                            <p class="font-serif text-xl font-bold text-forest-900 mt-0.5">Abhyanga + Patra Pinda Potli
+                            </p>
+                            <p class="text-xs text-stone-600 mt-1">Warm medicated herbal bolus therapy with steam for
+                                deep musculoskeletal & stress relief.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filterable Therapies Section -->
+    <section id="therapies" class="py-20 bg-white border-y border-sand-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.2em] text-gold-600 font-semibold">Authentic
+                        Panchakarma</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-forest-900 mt-2">Curated Healing
+                        Therapies</h2>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="flex flex-wrap gap-2" id="filter-buttons">
+                    <button data-filter="all"
+                        class="filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-forest-800 text-white transition">All
+                        Therapies</button>
+                    <button data-filter="detox"
+                        class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand-100 text-stone-700 hover:bg-sand-200 transition">Detox
+                        & Stress</button>
+                    <button data-filter="pain"
+                        class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand-100 text-stone-700 hover:bg-sand-200 transition">Joint
+                        & Spine</button>
+                    <button data-filter="skin-hair"
+                        class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand-100 text-stone-700 hover:bg-sand-200 transition">Skin
+                        & Hair Care</button>
+                </div>
+            </div>
+
+            <!-- Therapy Cards Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="therapy-grid">
+                <!-- Card 1 -->
+                <div class="therapy-card group rounded-2xl border border-sand-200 bg-sand-50/50 p-6 hover:shadow-lg hover:border-forest-600/30 transition flex flex-col justify-between"
+                    data-category="detox">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span
+                                class="text-xs font-semibold px-3 py-1 rounded-full bg-forest-100 text-forest-800">Stress
+                                & Mind</span>
+                            <span class="text-xs text-stone-400">45–60 Mins</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-forest-900 group-hover:text-gold-600 transition">
+                            Shirodhara & Takradhara</h3>
+                        <p class="text-sm text-stone-600 mt-2 leading-relaxed">Continuous rhythmic stream of warm
+                            medicated oil or buttermilk poured over the forehead to calm anxiety, insomnia, and
+                            migraine.</p>
+                    </div>
+                    <button onclick="openModal('Shirodhara / Takradhara')"
+                        class="mt-6 text-sm font-semibold text-forest-800 flex items-center gap-1 group-hover:translate-x-1 transition">
+                        Book Session <span>→</span>
+                    </button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="therapy-card group rounded-2xl border border-sand-200 bg-sand-50/50 p-6 hover:shadow-lg hover:border-forest-600/30 transition flex flex-col justify-between"
+                    data-category="pain">
+                    <div>
