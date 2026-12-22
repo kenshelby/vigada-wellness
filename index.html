@@ -1,219 +1,1270 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VigadaCare Wellness | Authentic Ayurveda & Panchakarma in Indirapuram</title>
-    <script src="https://tailwindcss.com"></script>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        forest: {
-                            50: '#f3f7f4',
-                            100: '#e2ece4',
-                            600: '#2d5a43',
-                            800: '#1b3b2b',
-                            900: '#12291e',
-                        },
-                        sand: {
-                            50: '#fbf9f5',
-                            100: '#f4efe6',
-                            200: '#e8decb',
-                        },
-                        gold: {
-                            500: '#c59b47',
-                            600: '#a88032',
-                        }
-                    },
-                    fontFamily: {
-                        serif: ['"Cormorant Garamond"', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                    }
-                }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="VigadaCare Wellness offers Ayurveda consultations and Panchakarma therapies in Niti Khand I, Indirapuram, Ghaziabad.">
+    <meta name="theme-color" content="#173b2b">
+    <title>VigadaCare Wellness | Ayurveda &amp; Panchakarma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --forest: #173b2b;
+            --forest-2: #24563e;
+            --sage: #e8efe8;
+            --cream: #faf8f2;
+            --sand: #eee7d9;
+            --gold: #b78a3e;
+            --ink: #26332b;
+            --muted: #68736b;
+            --white: #fff;
+            --shadow: 0 22px 60px rgba(28, 49, 36, .12);
+            --radius: 24px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            margin: 0;
+            color: var(--ink);
+            background: var(--cream);
+            font-family: "DM Sans", sans-serif;
+            line-height: 1.65;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+            cursor: pointer;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .container {
+            width: min(1160px, calc(100% - 48px));
+            margin-inline: auto;
+        }
+
+        .topbar {
+            background: var(--forest);
+            color: #f7f3e9;
+            font-size: 12px;
+        }
+
+        .topbar-inner {
+            min-height: 38px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .topbar p {
+            margin: 0;
+        }
+
+        .topbar a:hover {
+            color: #e6c27e;
+        }
+
+        .topbar-right {
+            display: flex;
+            gap: 22px;
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(250, 248, 242, .92);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(35, 70, 49, .1);
+        }
+
+        .nav-wrap {
+            min-height: 78px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .brand-mark {
+            width: 44px;
+            height: 44px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            color: #fff;
+            background: var(--forest);
+            font: 700 27px "Playfair Display", serif;
+        }
+
+        .brand-name {
+            display: block;
+            color: var(--forest);
+            font: 700 25px/1.05 "Playfair Display", serif;
+        }
+
+        .brand-sub {
+            display: block;
+            margin-top: 5px;
+            color: var(--gold);
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .17em;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            color: #455249;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            min-height: 48px;
+            padding: 0 23px;
+            border: 1px solid transparent;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: .2s ease;
+        }
+
+        .btn-primary {
+            background: var(--forest);
+            color: white;
+            box-shadow: 0 8px 20px rgba(23, 59, 43, .15);
+        }
+
+        .btn-primary:hover {
+            background: var(--forest-2);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border-color: #c9d0c8;
+            color: var(--forest);
+            background: rgba(255, 255, 255, .6);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--forest);
+            background: white;
+        }
+
+        .menu-toggle {
+            display: none;
+            border: 0;
+            background: transparent;
+            color: var(--forest);
+            font-size: 25px;
+        }
+
+        .hero {
+            padding: 76px 0 88px;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.12fr .88fr;
+            align-items: center;
+            gap: 68px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 7px 13px;
+            border-radius: 999px;
+            background: var(--sage);
+            color: var(--forest-2);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .04em;
+        }
+
+        .eyebrow-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--gold);
+        }
+
+        h1,
+        h2,
+        h3,
+        p {
+            margin-top: 0;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: "Playfair Display", serif;
+        }
+
+        h1 {
+            max-width: 690px;
+            margin: 24px 0 20px;
+            color: var(--forest);
+            font-size: clamp(44px, 5.5vw, 70px);
+            line-height: 1.08;
+            letter-spacing: -.04em;
+            font-weight: 600;
+        }
+
+        h1 em {
+            color: var(--gold);
+            font-weight: 500;
+        }
+
+        .hero-copy {
+            max-width: 590px;
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .proof-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            max-width: 540px;
+            margin-top: 42px;
+            padding-top: 24px;
+            border-top: 1px solid var(--sand);
+        }
+
+        .proof strong {
+            display: block;
+            color: var(--forest);
+            font: 600 25px "Playfair Display", serif;
+        }
+
+        .proof span {
+            display: block;
+            color: var(--muted);
+            font-size: 10px;
+            line-height: 1.4;
+        }
+
+        .hero-visual {
+            position: relative;
+            min-height: 570px;
+        }
+
+        .hero-photo {
+            position: absolute;
+            inset: 0 22px 25px 25px;
+            overflow: hidden;
+            border-radius: 180px 180px 28px 28px;
+            background: linear-gradient(145deg, #dce8dc, #b7cbb9);
+            box-shadow: var(--shadow);
+        }
+
+        .hero-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .photo-fallback {
+            width: 100%;
+            height: 100%;
+            display: grid;
+            place-items: center;
+            padding: 30px;
+            color: var(--forest);
+            text-align: center;
+            background: radial-gradient(circle at 35% 25%, #f5f0df 0 10%, transparent 11%), linear-gradient(145deg, #dce8dc, #a9c0aa);
+        }
+
+        .photo-fallback span {
+            font: 500 32px "Playfair Display", serif;
+        }
+
+        .signature-card {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: min(330px, 85%);
+            padding: 22px;
+            border: 1px solid rgba(255, 255, 255, .8);
+            border-radius: 18px;
+            background: rgba(255, 255, 255, .94);
+            box-shadow: var(--shadow);
+        }
+
+        .signature-card small {
+            color: var(--gold);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: .15em;
+            text-transform: uppercase;
+        }
+
+        .signature-card h3 {
+            margin: 5px 0 6px;
+            color: var(--forest);
+            font-size: 21px;
+        }
+
+        .signature-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .section {
+            padding: 88px 0;
+        }
+
+        .section-white {
+            background: #fff;
+            border-block: 1px solid var(--sand);
+        }
+
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 30px;
+            margin-bottom: 38px;
+        }
+
+        .section-kicker {
+            color: var(--gold);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            margin: 8px 0 0;
+            color: var(--forest);
+            font-size: clamp(34px, 4vw, 48px);
+            line-height: 1.15;
+        }
+
+        .section-intro {
+            max-width: 510px;
+            margin: 12px 0 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .filter-btn {
+            padding: 10px 15px;
+            border: 1px solid var(--sand);
+            border-radius: 999px;
+            color: #59645b;
+            background: #f8f6f0;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            border-color: var(--forest);
+            color: white;
+            background: var(--forest);
+        }
+
+        .therapy-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .therapy-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 270px;
+            padding: 25px;
+            border: 1px solid var(--sand);
+            border-radius: 18px;
+            background: #fbfaf6;
+            transition: .25s ease;
+        }
+
+        .therapy-card:hover {
+            transform: translateY(-5px);
+            border-color: #b9cbbb;
+            box-shadow: 0 16px 35px rgba(23, 59, 43, .08);
+        }
+
+        .card-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .tag {
+            padding: 5px 10px;
+            border-radius: 99px;
+            color: var(--forest-2);
+            background: var(--sage);
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .duration {
+            color: #929990;
+            font-size: 10px;
+        }
+
+        .therapy-card h3 {
+            margin: 0 0 9px;
+            color: var(--forest);
+            font-size: 23px;
+            line-height: 1.2;
+        }
+
+        .therapy-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .text-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 22px;
+            border: 0;
+            padding: 0;
+            color: var(--forest-2);
+            background: transparent;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .text-link:hover {
+            color: var(--gold);
+        }
+
+        .care-grid {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            align-items: center;
+            gap: 70px;
+        }
+
+        .care-panel {
+            padding: 34px;
+            border-radius: var(--radius);
+            color: #f7f5ed;
+            background: var(--forest);
+        }
+
+        .care-panel h3 {
+            margin: 0 0 12px;
+            font-size: 29px;
+        }
+
+        .care-panel p {
+            color: #d5dfd5;
+            font-size: 13px;
+        }
+
+        .care-list {
+            display: grid;
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .care-item {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .care-number {
+            display: grid;
+            place-items: center;
+            flex: 0 0 34px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            color: var(--forest);
+            background: #e5d4ad;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .care-item h3 {
+            margin: 0 0 3px;
+            color: var(--forest);
+            font-size: 20px;
+        }
+
+        .care-item p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .program-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 34px;
+        }
+
+        .program {
+            padding: 25px;
+            border-radius: 18px;
+            background: white;
+            border: 1px solid var(--sand);
+        }
+
+        .program-icon {
+            display: grid;
+            place-items: center;
+            width: 42px;
+            height: 42px;
+            margin-bottom: 17px;
+            border-radius: 14px;
+            color: var(--forest);
+            background: var(--sage);
+            font-size: 20px;
+        }
+
+        .program h3 {
+            margin: 0 0 7px;
+            color: var(--forest);
+            font-size: 21px;
+        }
+
+        .program p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .visit {
+            color: #f7f5ed;
+            background: #173b2b;
+        }
+
+        .visit-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .visit h2 {
+            color: white;
+        }
+
+        .visit .section-kicker {
+            color: #e1bf7b;
+        }
+
+        .visit-copy {
+            color: #d7e0d7;
+            font-size: 14px;
+        }
+
+        .visit-details {
+            display: grid;
+            gap: 15px;
+            margin: 26px 0;
+        }
+
+        .visit-detail {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            color: #f4f4ed;
+            font-size: 13px;
+        }
+
+        .visit-detail b {
+            display: block;
+            color: #d9c18f;
+            font-size: 10px;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+        }
+
+        .map-card {
+            min-height: 320px;
+            display: grid;
+            place-items: center;
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, .15);
+            border-radius: 22px;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, .04));
+        }
+
+        .map-card .map-symbol {
+            font-size: 44px;
+        }
+
+        .map-card h3 {
+            margin: 10px 0 5px;
+            font-size: 25px;
+        }
+
+        .map-card p {
+            max-width: 300px;
+            margin: 0 auto 20px;
+            color: #d7e0d7;
+            font-size: 12px;
+        }
+
+        footer {
+            padding: 25px 0;
+            color: #d4ddd4;
+            background: #10291e;
+            font-size: 11px;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .footer-inner p {
+            margin: 0;
+        }
+
+        .disclaimer {
+            max-width: 780px;
+            margin: 18px auto 0;
+            color: #8d9a8e;
+            font-size: 10px;
+            text-align: center;
+        }
+
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            display: none;
+            place-items: center;
+            padding: 20px;
+            background: rgba(12, 27, 19, .62);
+        }
+
+        .modal-backdrop.open {
+            display: grid;
+        }
+
+        .modal {
+            position: relative;
+            width: min(440px, 100%);
+            padding: 30px;
+            border-radius: 22px;
+            background: var(--cream);
+            box-shadow: var(--shadow);
+        }
+
+        .modal h3 {
+            margin: 0 0 8px;
+            color: var(--forest);
+            font-size: 27px;
+        }
+
+        .modal p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 13px;
+            right: 16px;
+            border: 0;
+            color: var(--muted);
+            background: transparent;
+            font-size: 25px;
+        }
+
+        .modal-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .modal-actions .btn {
+            flex: 1;
+        }
+
+        .mobile-nav {
+            display: none;
+        }
+
+        @media (max-width: 900px) {
+            .nav-links {
+                gap: 16px;
+            }
+
+            .nav-cta {
+                display: none;
+            }
+
+            .hero-grid {
+                gap: 35px;
+            }
+
+            .hero-visual {
+                min-height: 480px;
+            }
+
+            .therapy-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .care-grid,
+            .visit-grid {
+                gap: 35px;
             }
         }
-    </script>
+
+        @media (max-width: 680px) {
+            .container {
+                width: min(100% - 34px, 540px);
+            }
+
+            .topbar-inner {
+                justify-content: center;
+                padding: 8px 0;
+                text-align: center;
+            }
+
+            .topbar-right {
+                display: none;
+            }
+
+            .nav-wrap {
+                min-height: 68px;
+            }
+
+            .brand-name {
+                font-size: 22px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 68px;
+                left: 0;
+                right: 0;
+                display: none;
+                align-items: stretch;
+                gap: 0;
+                padding: 8px 22px 16px;
+                border-bottom: 1px solid var(--sand);
+                background: var(--cream);
+            }
+
+            .nav-links.open {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .nav-links a {
+                padding: 11px 0;
+            }
+
+            .hero {
+                padding: 52px 0 64px;
+            }
+
+            .hero-grid,
+            .care-grid,
+            .visit-grid {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: clamp(42px, 12vw, 58px);
+            }
+
+            .hero-copy {
+                font-size: 14px;
+            }
+
+            .hero-visual {
+                min-height: 430px;
+                margin-top: 5px;
+            }
+
+            .hero-photo {
+                inset: 0 16px 20px 10px;
+                border-radius: 150px 150px 24px 24px;
+            }
+
+            .proof-row {
+                gap: 10px;
+                margin-top: 32px;
+            }
+
+            .proof strong {
+                font-size: 21px;
+            }
+
+            .proof span {
+                font-size: 9px;
+            }
+
+            .section {
+                padding: 65px 0;
+            }
+
+            .section-head {
+                display: block;
+            }
+
+            .filters {
+                margin-top: 22px;
+            }
+
+            .therapy-grid,
+            .program-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .therapy-card {
+                min-height: 235px;
+            }
+
+            .care-panel {
+                padding: 26px;
+            }
+
+            .visit-grid {
+                gap: 28px;
+            }
+
+            .map-card {
+                min-height: 260px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
 </head>
 
-<body class="bg-sand-50 text-stone-800 font-sans antialiased selection:bg-forest-800 selection:text-white">
-
-    <!-- Top Info Bar -->
-    <div class="bg-forest-900 text-sand-100 text-xs py-2.5 px-4">
-        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
-            <p class="flex items-center gap-2">
-                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>Open Mon & Wed–Sun: 9:00 AM – 7:00 PM (Closed Tuesdays)</span>
-            </p>
-            <div class="flex items-center gap-4">
-                <a href="tel:+918595940275" class="hover:text-gold-500 transition">📞 +91 85959 40275</a>
-                <span class="hidden sm:inline text-forest-600">|</span>
-                <span class="hidden sm:inline">Niti Khand I, Indirapuram, Ghaziabad</span>
+<body>
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <p>● &nbsp;Open Mon &amp; Wed–Sun: 9:00 AM – 7:00 PM · Closed Tuesdays</p>
+            <div class="topbar-right">
+                <a href="tel:+918595940275">☎ +91 85959 40275</a>
+                <span>Niti Khand I, Indirapuram, Ghaziabad</span>
             </div>
         </div>
     </div>
 
-    <!-- Glassmorphic Navbar -->
-    <header class="sticky top-0 z-40 bg-sand-50/85 backdrop-blur-md border-b border-sand-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-3">
-                <div
-                    class="w-10 h-10 rounded-full bg-forest-800 text-sand-50 flex items-center justify-center font-serif text-2xl font-bold">
-                    V
-                </div>
-                <div>
-                    <span
-                        class="font-serif text-2xl font-bold tracking-tight text-forest-900 block leading-none">VigadaCare</span>
-                    <span class="text-[11px] uppercase tracking-[0.2em] text-gold-600 font-semibold">Ayurveda &
-                        Panchakarma</span>
-                </div>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="#home" aria-label="VigadaCare home">
+                <span class="brand-mark">V</span>
+                <span><span class="brand-name">VigadaCare</span><span class="brand-sub">Ayurveda &amp;
+                        Panchakarma</span></span>
             </a>
-
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-700">
-                <a href="#therapies" class="hover:text-forest-800 transition">Therapies</a>
-                <a href="#specialties" class="hover:text-forest-800 transition">Clinical Care</a>
-                <a href="#packages" class="hover:text-forest-800 transition">Wellness Programs</a>
-                <a href="#visit" class="hover:text-forest-800 transition">Visit Clinic</a>
+            <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+                <a href="#therapies">Therapies</a>
+                <a href="#care">Clinical care</a>
+                <a href="#programs">Wellness programs</a>
+                <a href="#visit">Visit clinic</a>
             </nav>
-
-            <div class="flex items-center gap-3">
-                <button onclick="openModal('Free Doctor Consultation')"
-                    class="bg-forest-800 hover:bg-forest-900 text-white text-sm font-medium px-5 py-2.5 rounded-full transition shadow-sm hover:shadow">
-                    Book Consultation
-                </button>
-            </div>
+            <a class="btn btn-primary nav-cta"
+                href="https://wa.me/918595940275?text=Hello%20VigadaCare%2C%20I%27d%20like%20to%20book%20a%20consultation."
+                target="_blank" rel="noopener">Book consultation <span>↗</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-7 space-y-6">
-                    <div
-                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-800 text-xs font-semibold tracking-wide">
-                        <span>★ 4.9 Rated in Indirapuram</span>
-                        <span>•</span>
-                        <span>Root-Cause Ayurvedic Healing</span>
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div>
+                    <span class="eyebrow"><span class="eyebrow-dot"></span> Ayurveda-led wellness in Indirapuram</span>
+                    <h1>A healthier you begins <em>within.</em></h1>
+                    <p class="hero-copy">Explore personalized Nadi Pariksha consultations, classical Panchakarma and
+                        restorative Ayurvedic therapies in a calm wellness setting in Indirapuram.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary"
+                            href="https://wa.me/918595940275?text=Hello%20VigadaCare%2C%20I%27d%20like%20to%20book%20a%20consultation."
+                            target="_blank" rel="noopener">Book a consultation <span>↗</span></a>
+                        <a class="btn btn-outline" href="#therapies">Explore therapies</a>
                     </div>
-
-                    <h1
-                        class="font-serif text-5xl sm:text-6xl lg:text-7xl font-semibold text-forest-900 leading-[1.08]">
-                        A healthy outside starts from <span class="italic text-gold-600 font-normal">within.</span>
-                    </h1>
-
-                    <p class="text-lg text-stone-600 max-w-2xl leading-relaxed">
-                        Experience personalized Nadi Pariksha consultations, classical Panchakarma detox, and
-                        restorative herbal therapies in a calm, sanitized sanctuary in Indirapuram.
-                    </p>
-
-                    <div class="flex flex-wrap items-center gap-4 pt-2">
-                        <button onclick="openModal('Free Ayurvedic Consultation')"
-                            class="bg-forest-800 hover:bg-forest-900 text-white font-medium px-7 py-3.5 rounded-full transition shadow-md">
-                            Book Free Doctor Consultation
-                        </button>
-                        <a href="#therapies"
-                            class="px-7 py-3.5 rounded-full border border-stone-300 hover:border-forest-800 text-forest-900 font-medium transition bg-white/60">
-                            Explore Therapies
-                        </a>
+                    <div class="proof-row">
+                        <div class="proof"><strong>Personal</strong><span>Consultation-led care</span></div>
+                        <div class="proof"><strong>Classical</strong><span>Ayurvedic approach</span></div>
+                        <div class="proof"><strong>Private</strong><span>Therapy setting</span></div>
                     </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-photo">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1100&q=85"
+                            alt="Calm spa treatment room" onerror="this.style.display='none'">
+                        <div class="photo-fallback"><span>Balance · Care · Wellbeing</span></div>
+                    </div>
+                    <div class="signature-card">
+                        <small>Signature ritual</small>
+                        <h3>Abhyanga + Patra Pinda Potli</h3>
+                        <p>Warm medicated herbal bolus therapy with steam. Suitability should be discussed with the
+                            practitioner.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-sand-200 max-w-lg">
+        <section class="section section-white" id="therapies">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="section-kicker">Authentic Panchakarma</span>
+                        <h2>Explore our therapies</h2>
+                        <p class="section-intro">Learn about selected Ayurvedic therapies and speak with the clinic to
+                            understand which option may be appropriate for you.</p>
+                    </div>
+                    <div class="filters" id="filter-buttons" aria-label="Filter therapies">
+                        <button class="filter-btn active" data-filter="all" aria-pressed="true">All therapies</button>
+                        <button class="filter-btn" data-filter="mind" aria-pressed="false">Mind &amp; stress</button>
+                        <button class="filter-btn" data-filter="body" aria-pressed="false">Body care</button>
+                        <button class="filter-btn" data-filter="consult" aria-pressed="false">Consultation</button>
+                    </div>
+                </div>
+                <div class="therapy-grid" id="therapy-grid">
+                    <article class="therapy-card" data-category="mind">
                         <div>
-                            <p class="font-serif text-3xl font-bold text-forest-900">100%</p>
-                            <p class="text-xs text-stone-500 mt-0.5">Classical Formulations</p>
+                            <div class="card-meta"><span class="tag">Stress &amp; mind</span><span
+                                    class="duration">45–60 mins*</span></div>
+                            <h3>Shirodhara &amp; Takradhara</h3>
+                            <p>A traditional therapy involving a continuous, gentle stream of oil or buttermilk over the
+                                forehead. Discuss suitability and expected outcomes with the practitioner.</p>
                         </div>
+                        <button class="text-link book-service" data-service="Shirodhara / Takradhara">Enquire about this
+                            therapy <span>→</span></button>
+                    </article>
+                    <article class="therapy-card" data-category="body">
                         <div>
-                            <p class="font-serif text-3xl font-bold text-forest-900">4.9 ★</p>
-                            <p class="text-xs text-stone-500 mt-0.5">Patient Satisfaction</p>
+                            <div class="card-meta"><span class="tag">Body care</span><span class="duration">Duration on
+                                    enquiry</span></div>
+                            <h3>Abhyanga</h3>
+                            <p>A traditional Ayurvedic oil massage. The oil, technique and treatment plan should be
+                                selected according to an individual consultation.</p>
                         </div>
+                        <button class="text-link book-service" data-service="Abhyanga">Enquire about this therapy
+                            <span>→</span></button>
+                    </article>
+                    <article class="therapy-card" data-category="body">
                         <div>
-                            <p class="font-serif text-3xl font-bold text-forest-900">Sanitized</p>
-                            <p class="text-xs text-stone-500 mt-0.5">Private Therapy Suites</p>
+                            <div class="card-meta"><span class="tag">Body care</span><span class="duration">Duration on
+                                    enquiry</span></div>
+                            <h3>Patra Pinda Potli</h3>
+                            <p>A traditional herbal bolus therapy, sometimes used alongside other therapies as part of a
+                                practitioner-guided care plan.</p>
+                        </div>
+                        <button class="text-link book-service" data-service="Patra Pinda Potli">Enquire about this
+                            therapy <span>→</span></button>
+                    </article>
+                    <article class="therapy-card" data-category="consult">
+                        <div>
+                            <div class="card-meta"><span class="tag">Consultation</span><span class="duration">By
+                                    appointment</span></div>
+                            <h3>Nadi Pariksha</h3>
+                            <p>An Ayurvedic pulse assessment used as part of a traditional consultation. Contact the
+                                clinic to ask about the consultation process.</p>
+                        </div>
+                        <button class="text-link book-service" data-service="Nadi Pariksha consultation">Book a
+                            consultation <span>→</span></button>
+                    </article>
+                    <article class="therapy-card" data-category="consult">
+                        <div>
+                            <div class="card-meta"><span class="tag">Personalized care</span><span class="duration">By
+                                    appointment</span></div>
+                            <h3>Ayurvedic consultation</h3>
+                            <p>Discuss your concerns, lifestyle and wellness goals with the practitioner before
+                                considering any therapy or program.</p>
+                        </div>
+                        <button class="text-link book-service" data-service="Ayurvedic consultation">Book a consultation
+                            <span>→</span></button>
+                    </article>
+                    <article class="therapy-card" data-category="body">
+                        <div>
+                            <div class="card-meta"><span class="tag">Panchakarma</span><span class="duration">Plan on
+                                    consultation</span></div>
+                            <h3>Panchakarma programs</h3>
+                            <p>Ask the clinic about available Panchakarma procedures, preparation, duration and
+                                practitioner assessment before booking.</p>
+                        </div>
+                        <button class="text-link book-service" data-service="Panchakarma program enquiry">Enquire about
+                            programs <span>→</span></button>
+                    </article>
+                </div>
+                <p style="margin:22px 0 0;color:var(--muted);font-size:10px">*Duration shown for Shirodhara / Takradhara
+                    was included in the supplied draft. Confirm all treatment durations and availability directly with
+                    the clinic.</p>
+            </div>
+        </section>
+
+        <section class="section" id="care">
+            <div class="container care-grid">
+                <div class="care-panel">
+                    <span class="section-kicker" style="color:#e1bf7b">A thoughtful first step</span>
+                    <h3>Start with a conversation.</h3>
+                    <p>Every person's needs are different. Begin with a consultation to discuss your health history,
+                        concerns and whether a particular Ayurvedic therapy is suitable.</p>
+                    <a class="btn" style="background:#e5d4ad;color:var(--forest);margin-top:10px"
+                        href="https://wa.me/918595940275?text=Hello%20VigadaCare%2C%20I%27d%20like%20to%20know%20about%20a%20consultation."
+                        target="_blank" rel="noopener">Speak to the clinic ↗</a>
+                </div>
+                <div>
+                    <span class="section-kicker">Personalized approach</span>
+                    <h2>Care that begins with listening</h2>
+                    <p class="section-intro">A clear consultation process helps you understand the options before
+                        deciding on a treatment.</p>
+                    <div class="care-list">
+                        <div class="care-item"><span class="care-number">01</span>
+                            <div>
+                                <h3>Discuss your concerns</h3>
+                                <p>Share your wellness goals and relevant health history with the practitioner.</p>
+                            </div>
+                        </div>
+                        <div class="care-item"><span class="care-number">02</span>
+                            <div>
+                                <h3>Understand your options</h3>
+                                <p>Ask about the proposed therapy, its process, duration, costs and possible risks.</p>
+                            </div>
+                        </div>
+                        <div class="care-item"><span class="care-number">03</span>
+                            <div>
+                                <h3>Make an informed choice</h3>
+                                <p>Proceed only after you understand the plan and feel comfortable with it.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <!-- Hero Visual Card -->
-                <div class="lg:col-span-5 relative">
-                    <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl bg-forest-100 relative">
-                        <img src="https://unsplash.com" alt="Ayurvedic oil massage and Shirodhara wellness therapy"
-                            class="w-full h-full object-cover" />
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-forest-900/70 via-transparent to-transparent">
+        <section class="section section-white" id="programs">
+            <div class="container">
+                <span class="section-kicker">Wellness programs</span>
+                <h2>Explore a considered wellness routine</h2>
+                <p class="section-intro">Ask the clinic about current programs and availability. Treatment plans should
+                    be individualized after consultation.</p>
+                <div class="program-grid">
+                    <article class="program">
+                        <div class="program-icon">✧</div>
+                        <h3>Relax &amp; unwind</h3>
+                        <p>Ask about therapies intended to support relaxation and a restorative wellness routine.</p>
+                    </article>
+                    <article class="program">
+                        <div class="program-icon">◌</div>
+                        <h3>Traditional body therapies</h3>
+                        <p>Learn about available oil and herbal therapies, and whether they are suitable for you.</p>
+                    </article>
+                    <article class="program">
+                        <div class="program-icon">❋</div>
+                        <h3>Panchakarma enquiry</h3>
+                        <p>Discuss the consultation, preparation, procedure options and expected schedule.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section visit" id="visit">
+            <div class="container visit-grid">
+                <div>
+                    <span class="section-kicker">Visit VigadaCare</span>
+                    <h2>Make time for your wellbeing.</h2>
+                    <p class="visit-copy">Get in touch to confirm appointment availability, current services and
+                        directions before visiting.</p>
+                    <div class="visit-details">
+                        <div class="visit-detail"><span>⌖</span>
+                            <div><b>Location</b>Niti Khand I, Indirapuram, Ghaziabad</div>
                         </div>
-                        <div
-                            class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-5 rounded-2xl shadow-lg">
-                            <p class="text-xs uppercase tracking-wider text-gold-600 font-semibold">Signature Ritual</p>
-                            <p class="font-serif text-xl font-bold text-forest-900 mt-0.5">Abhyanga + Patra Pinda Potli
-                            </p>
-                            <p class="text-xs text-stone-600 mt-1">Warm medicated herbal bolus therapy with steam for
-                                deep musculoskeletal & stress relief.</p>
+                        <div class="visit-detail"><span>◷</span>
+                            <div><b>Opening hours</b>Monday &amp; Wednesday–Sunday, 9:00 AM–7:00 PM<br>Closed Tuesdays
+                            </div>
+                        </div>
+                        <div class="visit-detail"><span>☎</span>
+                            <div><b>Call the clinic</b><a href="tel:+918595940275">+91 85959 40275</a></div>
                         </div>
                     </div>
+                    <a class="btn" style="background:#e5d4ad;color:var(--forest)"
+                        href="https://wa.me/918595940275?text=Hello%20VigadaCare%2C%20I%27d%20like%20to%20check%20appointment%20availability."
+                        target="_blank" rel="noopener">Message on WhatsApp ↗</a>
                 </div>
+                <div class="map-card">
+                    <div>
+                        <div class="map-symbol">⌖</div>
+                        <h3>Find the clinic</h3>
+                        <p>Niti Khand I, Indirapuram, Ghaziabad</p>
+                        <a class="btn btn-outline"
+                            href="https://www.google.com/maps/search/?api=1&query=Niti+Khand+I%2C+Indirapuram%2C+Ghaziabad"
+                            target="_blank" rel="noopener">Open in Google Maps ↗</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <p>© <span id="year"></span> VigadaCare Wellness. All rights reserved.</p>
+                <p>Ayurveda &amp; Panchakarma · Indirapuram, Ghaziabad</p>
+            </div>
+            <p class="disclaimer">Website information is for general awareness and is not medical advice. Ayurvedic
+                therapies may not be suitable for everyone. Consult a qualified healthcare professional for diagnosis or
+                treatment, and discuss risks and suitability before starting any therapy.</p>
+        </div>
+    </footer>
+
+    <div class="modal-backdrop" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal">
+            <button class="modal-close" id="modal-close" aria-label="Close dialog">×</button>
+            <h3 id="modal-title">Book a consultation</h3>
+            <p id="modal-copy">Contact VigadaCare to ask about appointments and availability.</p>
+            <div class="modal-actions">
+                <a class="btn btn-primary" id="modal-whatsapp" href="https://wa.me/918595940275" target="_blank"
+                    rel="noopener">WhatsApp ↗</a>
+                <a class="btn btn-outline" href="tel:+918595940275">Call clinic</a>
             </div>
         </div>
-    </section>
+    </div>
 
-    <!-- Filterable Therapies Section -->
-    <section id="therapies" class="py-20 bg-white border-y border-sand-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-                <div>
-                    <span class="text-xs uppercase tracking-[0.2em] text-gold-600 font-semibold">Authentic
-                        Panchakarma</span>
-                    <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-forest-900 mt-2">Curated Healing
-                        Therapies</h2>
-                </div>
+    <script>
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const therapyCards = document.querySelectorAll(".therapy-card");
 
-                <!-- Category Filters -->
-                <div class="flex flex-wrap gap-2" id="filter-buttons">
-                    <button data-filter="all"
-                        class="filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-forest-800 text-white transition">All
-                        Therapies</button>
-                    <button data-filter="detox"
-                        class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand-100 text-stone-700 hover:bg-sand-200 transition">Detox
-                        & Stress</button>
-                    <button data-filter="pain"
-                        class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand-100 text-stone-700 hover:bg-sand-200 transition">Joint
-                        & Spine</button>
-                    <button data-filter="skin-hair"
-                        class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand-100 text-stone-700 hover:bg-sand-200 transition">Skin
-                        & Hair Care</button>
-                </div>
-            </div>
+        filterButtons.forEach((button) => {
+            button.addEventListener("click", () => {
+                const filter = button.dataset.filter;
+                filterButtons.forEach((item) => {
+                    const active = item === button;
+                    item.classList.toggle("active", active);
+                    item.setAttribute("aria-pressed", String(active));
+                });
+                therapyCards.forEach((card) => {
+                    card.hidden = filter !== "all" && card.dataset.category !== filter;
+                });
+            });
+        });
 
-            <!-- Therapy Cards Grid -->
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="therapy-grid">
-                <!-- Card 1 -->
-                <div class="therapy-card group rounded-2xl border border-sand-200 bg-sand-50/50 p-6 hover:shadow-lg hover:border-forest-600/30 transition flex flex-col justify-between"
-                    data-category="detox">
-                    <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <span
-                                class="text-xs font-semibold px-3 py-1 rounded-full bg-forest-100 text-forest-800">Stress
-                                & Mind</span>
-                            <span class="text-xs text-stone-400">45–60 Mins</span>
-                        </div>
-                        <h3 class="font-serif text-2xl font-bold text-forest-900 group-hover:text-gold-600 transition">
-                            Shirodhara & Takradhara</h3>
-                        <p class="text-sm text-stone-600 mt-2 leading-relaxed">Continuous rhythmic stream of warm
-                            medicated oil or buttermilk poured over the forehead to calm anxiety, insomnia, and
-                            migraine.</p>
-                    </div>
-                    <button onclick="openModal('Shirodhara / Takradhara')"
-                        class="mt-6 text-sm font-semibold text-forest-800 flex items-center gap-1 group-hover:translate-x-1 transition">
-                        Book Session <span>→</span>
-                    </button>
-                </div>
+        const menuToggle = document.getElementById("menu-toggle");
+        const siteNav = document.getElementById("site-nav");
+        menuToggle.addEventListener("click", () => {
+            const isOpen = siteNav.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
+            menuToggle.textContent = isOpen ? "×" : "☰";
+        });
+        siteNav.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+                siteNav.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.textContent = "☰";
+            });
+        });
 
-                <!-- Card 2 -->
-                <div class="therapy-card group rounded-2xl border border-sand-200 bg-sand-50/50 p-6 hover:shadow-lg hover:border-forest-600/30 transition flex flex-col justify-between"
-                    data-category="pain">
-                    <div>
+        const modal = document.getElementById("booking-modal");
+        const modalCopy = document.getElementById("modal-copy");
+        const modalWhatsapp = document.getElementById("modal-whatsapp");
+        function openBooking(service) {
+            modalCopy.textContent = `Ask VigadaCare about ${service}, appointment availability and the next steps.`;
+            modalWhatsapp.href = `https://wa.me/918595940275?text=${encodeURIComponent(`Hello VigadaCare, I would like to enquire about ${service}.`)}`;
+            modal.classList.add("open");
+        }
+        document.querySelectorAll(".book-service").forEach((button) => {
+            button.addEventListener("click", () => openBooking(button.dataset.service));
+        });
+        document.getElementById("modal-close").addEventListener("click", () => modal.classList.remove("open"));
+        modal.addEventListener("click", (event) => {
+            if (event.target === modal) modal.classList.remove("open");
+        });
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") modal.classList.remove("open");
+        });
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
